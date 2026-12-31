@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 const (

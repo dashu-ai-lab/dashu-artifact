@@ -1,6 +1,6 @@
 package infrastructure
 
-import "dashu-artifact/internal/application"
+import "github.com/dashu-ai-lab/dashu-artifact/internal/application"
 
 // Adapter 是外部依赖的通用装配壳：只保存分面与是否就绪，不承载第三方 SDK 对象。
 type Adapter struct {

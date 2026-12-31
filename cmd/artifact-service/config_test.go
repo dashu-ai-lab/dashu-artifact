@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // testCertificatePEM 在内存生成隔离测试证书，不写工作区外临时文件、不接触正式凭据。

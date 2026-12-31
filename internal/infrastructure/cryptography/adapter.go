@@ -2,8 +2,8 @@
 package cryptography
 
 import (
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/infrastructure"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure"
 )
 
 // New 按 KMS 引用是否配置返回密钥分面；密钥不可用即失败关闭、不降级明文。

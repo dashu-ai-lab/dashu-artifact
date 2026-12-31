@@ -20,7 +20,7 @@ MAX_FUNCTION_LINES = 80
 MIN_CHINESE_RATIO = 0.30
 CHINESE = re.compile(r"[\u4e00-\u9fff]")
 LAYER_RULES = {
-    "internal/domain": (r"net/http|database/sql|pgx|github\.com/|internal/(transport|infrastructure)",),
+    "internal/domain": (r"net/http|database/sql|pgx|github\.com/(?!dashu-ai-lab/dashu-artifact/)|internal/(transport|infrastructure)",),
     "internal/application": (r"internal/(transport|infrastructure)|database/sql|pgx|net/http|\.Header",),
     "internal/transport": (r"database/sql|pgx|internal/infrastructure",),
     "internal/platform": (r"internal/(application|domain|infrastructure)",),

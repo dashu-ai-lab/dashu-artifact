@@ -5,8 +5,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // occupiedRules 构造 14 项占位规则；取值仅为测试夹具，不作为已签发受众或动作。

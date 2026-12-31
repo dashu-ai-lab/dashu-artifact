@@ -4,7 +4,7 @@ package application
 import (
 	"errors"
 
-	"dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
 )
 
 // Clock 是主库时钟的窄端口，供锁内复核使用；不引入具体基础设施类型。

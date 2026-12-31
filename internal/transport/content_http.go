@@ -7,9 +7,9 @@ import (
 	"net/http"
 	"strconv"
 
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/platform"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 var errContentChunk = errors.New("受管内容侧返回片段长度不符")

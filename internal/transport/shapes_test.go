@@ -5,8 +5,8 @@ import (
 	"regexp"
 	"testing"
 
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // identityOf 构造某档位的可信身份，源类型只作原六坐标比对。

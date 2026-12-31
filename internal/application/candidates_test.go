@@ -5,7 +5,7 @@ import (
 	"context"
 	"testing"
 
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 type stubCandidatePort struct {

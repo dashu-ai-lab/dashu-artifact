@@ -6,9 +6,9 @@ import (
 	"io"
 	"net/http"
 
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // 候选动作只放待签发占位值，不硬编码责任域受众／动作实际值。

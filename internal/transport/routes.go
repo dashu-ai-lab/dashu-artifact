@@ -5,7 +5,7 @@ package transport
 import (
 	"strings"
 
-	"dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
 )
 
 // 目录路径前缀；Location 只由已登记的 02/06 路径组合，不另定格式。

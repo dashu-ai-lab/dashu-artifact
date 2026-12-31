@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 var (

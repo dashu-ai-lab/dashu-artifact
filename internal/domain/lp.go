@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"strings"
 
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // LP(x) 的 4 字节无符号大端长度头；不用十进制冒号拼接，避免分量边界歧义。

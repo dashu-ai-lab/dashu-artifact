@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/infrastructure"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure"
 )
 
 // repoRoot 返回工程根，供只读静态断言定位分层源码。
@@ -43,6 +43,8 @@ func goFiles(t *testing.T, dir string) []string {
 // TestLayering 表驱动复核分层依赖与唯一组合根、单一监听。
 func TestLayering(t *testing.T) {
 	root := repoRoot(t)
+	// 本仓完整模块前缀属业务代码库，不因首段含 github.com 计入第三方 SDK 红线。
+	localPrefix := "github.com/dashu-ai-lab/dashu-artifact/"
 	cases := []struct {
 		name      string
 		dir       string
@@ -52,8 +54,8 @@ func TestLayering(t *testing.T) {
 			name: "domain 不导入 transport 或 infrastructure",
 			dir:  filepath.Join(root, "internal", "domain"),
 			forbidden: []string{
-				"dashu-artifact/internal/transport",
-				"dashu-artifact/internal/infrastructure",
+				"github.com/dashu-ai-lab/dashu-artifact/internal/transport",
+				"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure",
 			},
 		},
 		{
@@ -78,6 +80,9 @@ func TestLayering(t *testing.T) {
 				for _, item := range parsed.Imports {
 					path := strings.Trim(item.Path.Value, `"`)
 					for _, banned := range tc.forbidden {
+						if banned == "github.com/" && strings.HasPrefix(path, localPrefix) {
+							continue
+						}
 						if strings.Contains(path, banned) {
 							t.Fatalf("分层违规 %s 导入 %s", file, path)
 						}

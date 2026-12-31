@@ -2,8 +2,8 @@
 package taskauthorityhttp
 
 import (
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/infrastructure"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure"
 )
 
 // NewEligibility 装配资格／阶段核验分面；未配置即不推进写入。

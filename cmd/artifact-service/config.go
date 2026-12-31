@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // 独立前缀与候选开关数量；候选一律默认 false，不设线上默认阈值。

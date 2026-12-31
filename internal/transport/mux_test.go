@@ -6,11 +6,11 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/infrastructure"
-	"dashu-artifact/internal/platform"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // testAuthz 构造 14 项占位规则表，测试不硬编码已签发受众或动作值。

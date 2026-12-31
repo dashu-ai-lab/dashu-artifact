@@ -2,8 +2,8 @@
 package objectstore
 
 import (
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/infrastructure"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure"
 )
 
 // New 按对象端是否配置返回对象分面；未配置即候选分支失败关闭。

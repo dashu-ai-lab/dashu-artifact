@@ -8,10 +8,10 @@ import (
 	"strconv"
 	"strings"
 
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // versionData 是 AVI-02 可证的六个字段，不含隐藏总数、正文或对象定位。

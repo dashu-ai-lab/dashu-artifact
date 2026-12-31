@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // testServer 构造隔离 TLS 权威端，CA 固定为服务证书，不接触正式凭据。

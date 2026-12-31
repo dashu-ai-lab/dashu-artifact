@@ -3,16 +3,16 @@ package main
 import (
 	"net/http"
 
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/infrastructure"
-	"dashu-artifact/internal/infrastructure/cryptography"
-	"dashu-artifact/internal/infrastructure/engineproofhttp"
-	"dashu-artifact/internal/infrastructure/identityhttp"
-	"dashu-artifact/internal/infrastructure/objectstore"
-	"dashu-artifact/internal/infrastructure/postgres"
-	"dashu-artifact/internal/infrastructure/taskauthorityhttp"
-	"dashu-artifact/internal/transport"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure/cryptography"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure/engineproofhttp"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure/identityhttp"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure/objectstore"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure/postgres"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure/taskauthorityhttp"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/transport"
 )
 
 // assemble 是唯一组合根：先校验配置，再经构造函数注入窄端口，最后交给传输层。

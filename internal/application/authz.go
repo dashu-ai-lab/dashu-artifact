@@ -1,8 +1,8 @@
 package application
 
 import (
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // OperationRule 是逐操作的待签发占位配置；实际受众与动作值由 Identity 联签责任域提供。

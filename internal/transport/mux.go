@@ -5,10 +5,10 @@ import (
 	"errors"
 	"net/http"
 
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // 探针路径不属于 14 项正式目录，不承载业务数据或授权判定。

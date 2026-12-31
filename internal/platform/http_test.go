@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // decode 读取三字段信封，测试不自行构造第二套响应形状。

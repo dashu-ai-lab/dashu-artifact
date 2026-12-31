@@ -8,7 +8,7 @@ import (
 	"regexp"
 	"strings"
 
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // 请求号与 W3C Trace Context 的入站校验边界；只用于关联与重建，不参与授权或幂等。

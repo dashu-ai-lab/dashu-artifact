@@ -1,4 +1,4 @@
-module dashu-artifact
+module github.com/dashu-ai-lab/dashu-artifact
 
 go 1.24.0
 

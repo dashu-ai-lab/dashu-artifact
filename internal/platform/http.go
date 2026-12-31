@@ -7,7 +7,7 @@ import (
 	"errors"
 	"net/http"
 
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // Envelope 是接口规范 §2.1 固定的三字段响应；失败时 data 必须显式为 null。

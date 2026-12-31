@@ -2,8 +2,8 @@
 package transport
 
 import (
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // Profile 是档位标识；值来自可信服务身份与任务中心原始 claim，不由请求体选档。

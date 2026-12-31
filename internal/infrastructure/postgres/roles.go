@@ -6,7 +6,7 @@ import (
 	"context"
 	"errors"
 
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 var errRolePrivileged = errors.New("运行角色持有 DDL、整表 UPDATE、BYPASSRLS 或对象所有权")

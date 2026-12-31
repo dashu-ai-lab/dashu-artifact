@@ -6,8 +6,8 @@ import (
 	"context"
 	"errors"
 
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // ASCII 上界只用于原幂等键字符集复核，不是业务阈值。

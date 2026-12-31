@@ -2,8 +2,8 @@
 package identityhttp
 
 import (
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/infrastructure"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure"
 )
 
 // New 按权威基址是否配置返回身份分面；未配置即逐动作授权失败关闭。

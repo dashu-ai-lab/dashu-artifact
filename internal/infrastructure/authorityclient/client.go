@@ -12,7 +12,7 @@ import (
 	"net/url"
 	"time"
 
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // 固定最低 TLS 版本；两类超时由配置注入，不设线上默认候选值。

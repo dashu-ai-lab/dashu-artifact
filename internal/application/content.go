@@ -7,8 +7,8 @@ import (
 	"errors"
 	"strconv"
 
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 var errAADIncomplete = errors.New("AAD 绑定分量不完整")

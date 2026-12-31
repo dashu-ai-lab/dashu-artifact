@@ -2,8 +2,8 @@
 package postgres
 
 import (
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/infrastructure"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure"
 )
 
 // New 按 DSN 是否配置返回数据库分面；未配置不建立连接，也不放行写入。

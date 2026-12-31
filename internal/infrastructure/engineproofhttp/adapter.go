@@ -2,8 +2,8 @@
 package engineproofhttp
 
 import (
-	"dashu-artifact/internal/application"
-	"dashu-artifact/internal/infrastructure"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/application"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/infrastructure"
 )
 
 // New 按证据端基址是否配置返回分面；不可用时只关闭依赖其的分面，不摘除已接纳读。

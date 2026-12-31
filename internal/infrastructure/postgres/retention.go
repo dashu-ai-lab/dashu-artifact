@@ -6,8 +6,8 @@ import (
 	"context"
 	"errors"
 
-	"dashu-artifact/internal/domain"
-	"dashu-artifact/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/domain"
+	"github.com/dashu-ai-lab/dashu-artifact/internal/platform/specconst"
 )
 
 // 保留原因、清理状态与四条状态轴的已登记取值；不另造枚举。
